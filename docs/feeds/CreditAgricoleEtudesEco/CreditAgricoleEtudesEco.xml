@@ -1,5 +1,64 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Tue, 01 Dec 2026 06:30:02 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Wed, 02 Dec 2026 04:02:44 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
++++ 
+@@ -56,7 +56,7 @@
+ 
+ Experts
+ 
+-508
++509
+ 
+ Publications ECO
+ 
+@@ -155,6 +155,24 @@
+ 
+ # Les dernières analyses
+ 
++Image principale
++
++[![Espagne – L’alternance à droite est actée](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Espagne-elections-AdobeStock_455050726-1920px.jpg?itok=p8zmTAz_ "Espagne – L’alternance à droite est actée")](https://etudes-economiques.credit-agricole.com/fr/espagne-lalternance-droite-est-actee)
++
++[Espagne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A56)
++
++[Espagne – L’alternance à droite est actée](/fr/espagne-lalternance-droite-est-actee)
++
++Date de publication
++
++01 Décembre 2026
++
++ • 
++
++Type de contenu
++
++Publication ECO
++
+ [Gestion d'actifs](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A66)
+ 
+ [France](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A18)
+@@ -278,26 +296,6 @@
+ [Focus Allemagne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A284)
+ 
+ [Énergies renouvelables – 25 ans d’Energiewende : quel bilan en Allemagne ?](/fr/energies-renouvelables-25-ans-denergiewende-quel-bilan-en-allemagne)
+-
+-Date de publication
+-
+-25 Novembre 2026
+-
+- • 
+-
+-Type de contenu
+-
+-Publication ECO
+-
+-Image principale
+-
+-[![Infographie – Panorama de l'industrie chimique en Allemagne](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/Allemagne-industrie-chimique-AdobeStock_0f4c6be7-a735-4682-ab7f-a0b7cb74ae71-1920px.jpg?itok=BZ7KVCOf "Infographie – Panorama de l'industrie chimique en Allemagne")](https://etudes-economiques.credit-agricole.com/fr/infographie-panorama-de-lindustrie-chimique-en-allemagne)
+-
+-[Industrie](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A25)
+-
+-[Focus Allemagne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A284)
+-
+-[Infographie – Panorama de l'industrie chimique en Allemagne](/fr/infographie-panorama-de-lindustrie-chi&lt;/pre&gt;</description><guid isPermaLink="false">778998d299823481</guid><pubDate>Wed, 02 Dec 2026 04:02:42 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -173,7 +173,7 @@
  
@@ -1089,66 +1148,4 @@
 +![Webconférence - Monde – Scénario 2026-2027](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-07/Monde-Scenario-GettyImages-813402032-1920px.jpg?itok=-OTY6uuz "Webconférence - Monde – Scénario 2026-2027")
  
  [Scénario macroéconomique](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A232)
- &lt;/pre&gt;</description><guid isPermaLink="false">8f87cfb2f821b51e</guid><pubDate>Tue, 03 Nov 2026 00:38:13 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
-+++ 
-@@ -56,7 +56,7 @@
- 
- Experts
- 
--503
-+504
- 
- Publications ECO
- 
-@@ -93,7 +93,7 @@
- 
- Image principale
- 
--![Royaume-Uni  - Scénario](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-03/UK-Tower-Bridge-GettyImages-1071006750-1920px.jpg?itok=EXROkFVS "Royaume-Uni  - Scénario")
-+[![Royaume-Uni  - Scénario](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-03/UK-Tower-Bridge-GettyImages-1071006750-1920px.jpg?itok=P5njgfLX "Royaume-Uni  - Scénario")](https://etudes-economiques.credit-agricole.com/fr/royaume-uni-scenario-2026-2027-leconomie-resiste-mais-letau-se-resserre)
- 
- [Scénario macroéconomique](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A232)
- 
-@@ -157,6 +157,28 @@
- 
- Image principale
- 
-+[![](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/PR-lib-revpoints%201.png?itok=LdjyTtBk)](https://etudes-economiques.credit-agricole.com/fr/revolut-linterface-devant-bruxelles)
-+
-+[Banque de détail](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A203)
-+
-+[Fintech](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A261)
-+
-+[Banque - Finance](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A246)
-+
-+[Revolut, l’interface devant Bruxelles](/fr/revolut-linterface-devant-bruxelles)
-+
-+Date de publication
-+
-+02 Novembre 2026
-+
-+ • 
-+
-+Type de contenu
-+
-+Publication ECO
-+
-+Image principale
-+
- [![](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-10/Empreinte-carbone-shutterstock_2760068199_1920.png?itok=b1BSslpl)](https://etudes-economiques.credit-agricole.com/fr/france-lempreinte-carbone-marque-le-pas-en-2025-sous-leffet-des-variations-de-stocks)
- 
- [France](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A18)
-@@ -280,26 +302,6 @@
- Date de publication
- 
- 23 Octobre 2026
--
-- • 
--
--Type de contenu
--
--Publication ECO
--
--Image principale
--
--[![La guerre impose de réancrer la c&lt;/pre&gt;</description><guid isPermaLink="false">00693e3d970487b5</guid><pubDate>Mon, 02 Nov 2026 17:53:54 +0000</pubDate></item></channel></rss>
+ &lt;/pre&gt;</description><guid isPermaLink="false">8f87cfb2f821b51e</guid><pubDate>Tue, 03 Nov 2026 00:38:13 +0000</pubDate></item></channel></rss>
