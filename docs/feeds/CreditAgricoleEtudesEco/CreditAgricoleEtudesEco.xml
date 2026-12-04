@@ -1,5 +1,58 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Fri, 04 Dec 2026 14:25:47 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Fri, 04 Dec 2026 22:21:17 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
++++ 
+@@ -56,7 +56,7 @@
+ 
+ Experts
+ 
+-506
++507
+ 
+ Publications ECO
+ 
+@@ -157,6 +157,24 @@
+ 
+ Image principale
+ 
++[![L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Theme_panorama-global_1920px_6.jpg?itok=8SEPsDfr "L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-4-decembre-2026)
++
++[Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
++
++[Monde – L'actualité de la semaine – 4 décembre 2026](/fr/monde-lactualite-de-la-semaine-4-decembre-2026)
++
++Date de publication
++
++04 Décembre 2026
++
++ • 
++
++Type de contenu
++
++Publication ECO
++
++Image principale
++
+ [![Espagne – L’alternance à droite est actée](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Espagne-elections-AdobeStock_455050726-1920px.jpg?itok=p8zmTAz_ "Espagne – L’alternance à droite est actée")](https://etudes-economiques.credit-agricole.com/fr/espagne-lalternance-droite-est-actee)
+ 
+ [Espagne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A56)
+@@ -276,26 +294,6 @@
+ [Focus Allemagne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A284)
+ 
+ [Énergie – Un géant énergétique au sein de l’Union européenne](/fr/energie-un-geant-energetique-au-sein-de-lunion-europeenne)
+-
+-Date de publication
+-
+-25 Novembre 2026
+-
+- • 
+-
+-Type de contenu
+-
+-Publication ECO
+-
+-Image principale
+-
+-[![Infographie – La transition énergétique allemande : des premières lois aux objectifs de neutralité carbone](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Allemagne-EnergiesRenouvelables_shutterstock_2498872567_1920.jpg?itok=_iPzeCB- "Infographie – La transition énergétique allemande : des premières lois aux objectifs de neutralité carbone")](https://etudes-economiques.credit-agricole.com/fr/infographie-la-transition-energetique-allemande-des-premieres-lois-aux-objectifs-de-neutrali&lt;/pre&gt;</description><guid isPermaLink="false">d0792df812f3e7b2</guid><pubDate>Fri, 04 Dec 2026 22:21:16 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -56,7 +56,7 @@
  
@@ -1159,14 +1212,4 @@
 +[![GÉOPOLITIQUE – Ce que les Midterms ne changeront pas : la crise du compromis politique](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-10/USA-polarisation-shutterstock_2191040749-1920px.jpg?itok=DmljZPZ4 "GÉOPOLITIQUE – Ce que les Midterms ne changeront pas : la crise du compromis politique")](https://etudes-economiques.credit-agricole.com/fr/geopolitique-ce-que-les-midterms-ne-changeront-pas-la-crise-du-compromis-politique)
  
  [Etats-Unis](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A48)
- &lt;/pre&gt;</description><guid isPermaLink="false">cd75760a78af407a</guid><pubDate>Wed, 04 Nov 2026 22:27:14 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
-+++ 
-@@ -291,7 +291,7 @@
- 
- Image principale
- 
--[![GÉOPOLITIQUE – Ce que les Midterms ne changeront pas : la crise du compromis politique](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-10/USA-polarisation-shutterstock_2191040749-1920px.jpg?itok=DmljZPZ4 "GÉOPOLITIQUE – Ce que les Midterms ne changeront pas : la crise du compromis politique")](https://etudes-economiques.credit-agricole.com/fr/geopolitique-ce-que-les-midterms-ne-changeront-pas-la-crise-du-compromis-politique)
-+![GÉOPOLITIQUE – Ce que les Midterms ne changeront pas : la crise du compromis politique](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-10/USA-polarisation-shutterstock_2191040749-1920px.jpg?itok=CIMnlJHu "GÉOPOLITIQUE – Ce que les Midterms ne changeront pas : la crise du compromis politique")
- 
- [Etats-Unis](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A48)
- &lt;/pre&gt;</description><guid isPermaLink="false">2053a3229e747cbb</guid><pubDate>Wed, 04 Nov 2026 08:47:53 +0000</pubDate></item></channel></rss>
+ &lt;/pre&gt;</description><guid isPermaLink="false">cd75760a78af407a</guid><pubDate>Wed, 04 Nov 2026 22:27:14 +0000</pubDate></item></channel></rss>
