@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Fri, 04 Dec 2026 05:45:08 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Fri, 04 Dec 2026 14:25:47 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
++++ 
+@@ -56,7 +56,7 @@
+ 
+ Experts
+ 
+-508
++506
+ 
+ Publications ECO
+ &lt;/pre&gt;</description><guid isPermaLink="false">c97d43665ca4cbe9</guid><pubDate>Fri, 04 Dec 2026 14:25:46 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -191,7 +191,7 @@
  
@@ -1159,14 +1169,4 @@
 +![GÉOPOLITIQUE – Ce que les Midterms ne changeront pas : la crise du compromis politique](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-10/USA-polarisation-shutterstock_2191040749-1920px.jpg?itok=CIMnlJHu "GÉOPOLITIQUE – Ce que les Midterms ne changeront pas : la crise du compromis politique")
  
  [Etats-Unis](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A48)
- &lt;/pre&gt;</description><guid isPermaLink="false">2053a3229e747cbb</guid><pubDate>Wed, 04 Nov 2026 08:47:53 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
-+++ 
-@@ -215,7 +215,7 @@
- 
- Image principale
- 
--[![](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2025-11/Monde-graphiques-GettyImages-956718822-1920px.jpg?itok=zZi7SOUh)](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-30-octobre-2026)
-+![](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2025-11/Monde-graphiques-GettyImages-956718822-1920px.jpg?itok=O6gYC7NR)
- 
- [Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
- &lt;/pre&gt;</description><guid isPermaLink="false">2044be820e3fe656</guid><pubDate>Tue, 03 Nov 2026 15:53:31 +0000</pubDate></item></channel></rss>
+ &lt;/pre&gt;</description><guid isPermaLink="false">2053a3229e747cbb</guid><pubDate>Wed, 04 Nov 2026 08:47:53 +0000</pubDate></item></channel></rss>
