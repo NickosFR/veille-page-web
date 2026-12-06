@@ -1370,5 +1370,12 @@
     "detected_at": "2026-12-06T12:55:56.749282+00:00",
     "status": "changed",
     "diff": "--- \n+++ \n@@ -56,7 +56,7 @@\n \n Experts\n \n-506\n+505\n \n Publications ECO\n "
+  },
+  {
+    "guid": "074376a53d7a5245",
+    "url": "https://etudes-economiques.credit-agricole.com/fr",
+    "detected_at": "2026-12-06T21:07:41.011218+00:00",
+    "status": "changed",
+    "diff": "--- \n+++ \n@@ -56,7 +56,7 @@\n \n Experts\n \n-505\n+504\n \n Publications ECO\n "
   }
 ]
