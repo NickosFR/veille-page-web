@@ -1,5 +1,60 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Mon, 07 Dec 2026 03:01:36 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Mon, 07 Dec 2026 14:45:56 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
++++ 
+@@ -56,7 +56,7 @@
+ 
+ Experts
+ 
+-504
++505
+ 
+ Publications ECO
+ 
+@@ -157,7 +157,25 @@
+ 
+ Image principale
+ 
+-[![L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Theme_panorama-global_1920px_6.jpg?itok=8SEPsDfr "L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-4-decembre-2026)
++[![Italie – Une croissance qui résiste dans un environnement dégradé](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Italie-graphique-a-barres-GettyImages-1477097900-1920px.jpg?itok=41yhOiim "Italie – Une croissance qui résiste dans un environnement dégradé")](https://etudes-economiques.credit-agricole.com/fr/italie-une-croissance-qui-resiste-dans-un-environnement-degrade)
++
++[Italie](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A41)
++
++[Italie – Une croissance qui résiste dans un environnement dégradé](/fr/italie-une-croissance-qui-resiste-dans-un-environnement-degrade)
++
++Date de publication
++
++07 Décembre 2026
++
++ • 
++
++Type de contenu
++
++Publication ECO
++
++Image principale
++
++![L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-12/Theme_panorama-global_1920px_6.jpg?itok=RBWLKA9R "L'actualité de la semaine")
+ 
+ [Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
+ 
+@@ -274,26 +292,6 @@
+ [Focus Allemagne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A284)
+ 
+ [Infographie – Panorama de l’industrie de défense en Allemagne](/fr/infographie-panorama-de-lindustrie-de-defense-en-allemagne)
+-
+-Date de publication
+-
+-25 Novembre 2026
+-
+- • 
+-
+-Type de contenu
+-
+-Publication ECO
+-
+-Image principale
+-
+-[![Énergie – Un géant énergétique au sein de l’Union européenne](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/Allemagne_Energie_shutterstock_2828406845_1920.jpg?itok=WLRdimbv "Énergie – Un gé&lt;/pre&gt;</description><guid isPermaLink="false">592230fd1be0de2f</guid><pubDate>Mon, 07 Dec 2026 14:45:55 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -56,7 +56,7 @@
  
@@ -1129,14 +1184,4 @@
 -
 -[Etats-Unis](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A48)
 -
--[Chine-États-Unis : la « stabilité strat&lt;/pre&gt;</description><guid isPermaLink="false">3d41b4a945d27b31</guid><pubDate>Fri, 06 Nov 2026 15:42:58 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
-+++ 
-@@ -56,7 +56,7 @@
- 
- Experts
- 
--504
-+505
- 
- Publications ECO
- &lt;/pre&gt;</description><guid isPermaLink="false">93feec1f39593920</guid><pubDate>Fri, 06 Nov 2026 07:43:00 +0000</pubDate></item></channel></rss>
+-[Chine-États-Unis : la « stabilité strat&lt;/pre&gt;</description><guid isPermaLink="false">3d41b4a945d27b31</guid><pubDate>Fri, 06 Nov 2026 15:42:58 +0000</pubDate></item></channel></rss>
