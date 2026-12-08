@@ -1,5 +1,24 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Tue, 08 Dec 2026 04:00:27 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Tue, 08 Dec 2026 16:16:05 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
++++ 
+@@ -133,7 +133,7 @@
+ 
+ Image principale
+ 
+-[![Webconférence - Monde – Scénario 2026-2027](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-07/Monde-Scenario-GettyImages-813402032-1920px.jpg?itok=NqITIa7A "Webconférence - Monde – Scénario 2026-2027")](https://etudes-economiques.credit-agricole.com/fr/monde-scenario-2026-2027-les-couches-de-risque-se-superposent)
++![Webconférence - Monde – Scénario 2026-2027](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-07/Monde-Scenario-GettyImages-813402032-1920px.jpg?itok=-OTY6uuz "Webconférence - Monde – Scénario 2026-2027")
+ 
+ [Scénario macroéconomique](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A232)
+ 
+@@ -227,7 +227,7 @@
+ 
+ Image principale
+ 
+-[![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-10/Monde-graphiques-GettyImages-2239907452-1920px.jpg?itok=Um3Ecs51 "Monde – L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-27-novembre-2026)
++![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-10/Monde-graphiques-GettyImages-2239907452-1920px.jpg?itok=OvlFn21d "Monde – L'actualité de la semaine")
+ 
+ [Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
+ &lt;/pre&gt;</description><guid isPermaLink="false">29593a8af4b4f312</guid><pubDate>Tue, 08 Dec 2026 16:16:04 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -227,7 +227,7 @@
  
@@ -1084,59 +1103,4 @@
 +[![Scénario France](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-07/France-tour-Eiffel-GettyImages-601763009-1920px.jpg?itok=Tkzsqcnc "Scénario France")](https://etudes-economiques.credit-agricole.com/fr/france-scenario-2026-2027-navigation-en-eaux-troubles-garder-la-tete-hors-de-leau)
  
  [Scénario macroéconomique](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A232)
- &lt;/pre&gt;</description><guid isPermaLink="false">b96fb888c7a37137</guid><pubDate>Sat, 07 Nov 2026 08:25:52 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
-+++ 
-@@ -56,7 +56,7 @@
- 
- Experts
- 
--503
-+504
- 
- Publications ECO
- 
-@@ -157,6 +157,24 @@
- 
- Image principale
- 
-+[![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/Theme_panorama-global_1920px_4.jpg?itok=TwEumonQ "Monde – L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-6-novembre-2026)
-+
-+[Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
-+
-+[Monde – L'actualité de la semaine – 6 novembre 2026](/fr/monde-lactualite-de-la-semaine-6-novembre-2026)
-+
-+Date de publication
-+
-+06 Novembre 2026
-+
-+ • 
-+
-+Type de contenu
-+
-+Publication ECO
-+
-+Image principale
-+
- [![Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/UK-Westminster-drapeau-GettyImages-1080705820-1920px.jpg?itok=fhz10PCV "Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire")](https://etudes-economiques.credit-agricole.com/fr/royaume-uni-un-budget-2026-sous-contrainte-entre-soutien-la-croissance-et-rigueur-budgetaire)
- 
- [Royaume-Uni](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A59)
-@@ -280,26 +298,6 @@
- Date de publication
- 
- 30 Octobre 2026
--
-- • 
--
--Type de contenu
--
--Publication ECO
--
--Image principale
--
--[![Scénario France](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/image_lire_aussi/public/2026-07/France-tour-Eiffel-GettyImages-601763009-1920px.jpg?itok=MM4a_nvq "Scénario France")](https://etudes-economiques.credit-agricole.com/fr/france-scenario-2026-2027-navigation-en-eaux-troubles-garder-la-tete-hors-de-leau)
--
--[Scénario macroéconomique](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A232)
--
--[France](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A18)
--
--[France : Scénario 2026-2027 – Navigat&lt;/pre&gt;</description><guid isPermaLink="false">9a830efea07dc399</guid><pubDate>Fri, 06 Nov 2026 21:19:11 +0000</pubDate></item></channel></rss>
+ &lt;/pre&gt;</description><guid isPermaLink="false">b96fb888c7a37137</guid><pubDate>Sat, 07 Nov 2026 08:25:52 +0000</pubDate></item></channel></rss>

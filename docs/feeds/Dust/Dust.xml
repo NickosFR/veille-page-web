@@ -1,5 +1,34 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — Dust</title><link>https://dust.tt/blog</link><description>Changements détectés sur les pages surveillées par la veille « Dust ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Tue, 08 Dec 2026 04:00:25 +0000</lastBuildDate><item><title>Changement détecté sur https://dust.tt/blog</title><link>https://dust.tt/blog</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — Dust</title><link>https://dust.tt/blog</link><description>Changements détectés sur les pages surveillées par la veille « Dust ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Tue, 08 Dec 2026 16:16:04 +0000</lastBuildDate><item><title>Changement détecté sur https://dust.tt/blog</title><link>https://dust.tt/blog</link><description>&lt;pre&gt;--- 
++++ 
+@@ -61,17 +61,23 @@
+ 
+ [All](/blog)[Events](/blog?tag=Events)[Joining Dust](/blog?tag=Joining%20Dust)[News](/blog?tag=News)[Product](/blog?tag=Product)[Customer Stories](/customers)
+ 
+-[![How to build your first collaborative app in Dust](https://images.ctfassets.net/751ge4ljeqso/3itJ1zzmlDe5AxSsbv4WsQ/e294222e3570a2f37c7a0b50e3e9cf43/How_to_build_your_first_collaborative_app_in_Dust.png?w=3840&amp;fm=webp&amp;q=75)](/blog/how-to-build-your-collaborative-app-in-dust)
++[![Dust x Argon](https://images.ctfassets.net/751ge4ljeqso/3zyHyO2cH5u1lt7HigwVMs/f64b06ba9df836c5b453218fcd70fe11/Dust_x_Argon.png?w=3840&amp;fm=webp&amp;q=75)](/blog/argon-co-dust-ai-partnership)
++
++December 8, 2026
++
++[## Argon &amp; Co and Dust partner to transform business processes with AI](/blog/argon-co-dust-ai-partnership)
++
++The operations strategy and transformation consultancy and the collaborative AI platform are combining their expertise to redesign business processes and...
++
++[Read full article](/blog/argon-co-dust-ai-partnership)
++
++[![How to build your first collaborative app in Dust](https://images.ctfassets.net/751ge4ljeqso/3itJ1zzmlDe5AxSsbv4WsQ/e294222e3570a2f37c7a0b50e3e9cf43/How_to_build_your_first_collaborative_app_in_Dust.png?w=3840&amp;fm=webp&amp;q=75)
+ 
+ December 3, 2026
+ 
+-[## How to build your first collaborative app in Dust](/blog/how-to-build-your-collaborative-app-in-dust)
++### How to build your first collaborative app in Dust
+ 
+-Ask an AI assistant for an onboarding tracker and it builds one for you. It gets you through your next customer meeting, and then a teammate asks their own AI...
+-
+-[Read full article](/blog/how-to-build-your-collaborative-app-in-dust)
+-
+-[![Apps in Dust](https://images.ctfassets.net/751ge4ljeqso/2Wk6s0Y6nV0EUcX2cNlU96/d45e6c596b82e467d0d64934208ff980/Apps_in_Dust.png?w=3840&amp;fm=webp&amp;q=75)
++Ask an AI assistant for an onboarding tracker and it builds one for you. It gets you through your next customer meeting, and then a teammate asks their own AI...](/blog/how-t&lt;/pre&gt;</description><guid isPermaLink="false">3e0fc4191115eaea</guid><pubDate>Tue, 08 Dec 2026 16:16:02 +0000</pubDate></item><item><title>Changement détecté sur https://dust.tt/blog</title><link>https://dust.tt/blog</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -61,17 +61,23 @@
  
