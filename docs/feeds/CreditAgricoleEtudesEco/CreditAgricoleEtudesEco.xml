@@ -1,5 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Mon, 07 Dec 2026 14:45:56 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Tue, 08 Dec 2026 04:00:27 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
++++ 
+@@ -227,7 +227,7 @@
+ 
+ Image principale
+ 
+-![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-10/Monde-graphiques-GettyImages-2239907452-1920px.jpg?itok=OvlFn21d "Monde – L'actualité de la semaine")
++[![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-10/Monde-graphiques-GettyImages-2239907452-1920px.jpg?itok=Um3Ecs51 "Monde – L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-27-novembre-2026)
+ 
+ [Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
+ &lt;/pre&gt;</description><guid isPermaLink="false">b74eeeb9b8c1e201</guid><pubDate>Tue, 08 Dec 2026 04:00:25 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -56,7 +56,7 @@
  
@@ -1129,59 +1139,4 @@
 -
 -[France](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A18)
 -
--[France : Scénario 2026-2027 – Navigat&lt;/pre&gt;</description><guid isPermaLink="false">9a830efea07dc399</guid><pubDate>Fri, 06 Nov 2026 21:19:11 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
-+++ 
-@@ -56,7 +56,7 @@
- 
- Experts
- 
--505
-+503
- 
- Publications ECO
- 
-@@ -157,6 +157,24 @@
- 
- Image principale
- 
-+[![Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/UK-Westminster-drapeau-GettyImages-1080705820-1920px.jpg?itok=fhz10PCV "Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire")](https://etudes-economiques.credit-agricole.com/fr/royaume-uni-un-budget-2026-sous-contrainte-entre-soutien-la-croissance-et-rigueur-budgetaire)
-+
-+[Royaume-Uni](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A59)
-+
-+[Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire](/fr/royaume-uni-un-budget-2026-sous-contrainte-entre-soutien-la-croissance-et-rigueur-budgetaire)
-+
-+Date de publication
-+
-+06 Novembre 2026
-+
-+ • 
-+
-+Type de contenu
-+
-+Publication ECO
-+
-+Image principale
-+
- [![ESPAGNE](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-04/Espagne-Madrid-GettyImages-472624846-1920px.jpg?itok=3BHo-hk5 "ESPAGNE")](https://etudes-economiques.credit-agricole.com/fr/espagne-scenario-2026-2027-une-dynamique-persistante)
- 
- [Scénario macroéconomique](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A232)
-@@ -282,26 +300,6 @@
- Date de publication
- 
- 28 Octobre 2026
--
-- • 
--
--Type de contenu
--
--Publication ECO
--
--Image principale
--
--[![](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-10/USA_Chine_shutterstock_2620928527_1920.png?itok=kiEvngIv)](https://etudes-economiques.credit-agricole.com/fr/chine-etats-unis-la-stabilite-strategique-lepreuve-des-ambitions-chinoises)
--
--[Chine](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A73)
--
--[Etats-Unis](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A48)
--
--[Chine-États-Unis : la « stabilité strat&lt;/pre&gt;</description><guid isPermaLink="false">3d41b4a945d27b31</guid><pubDate>Fri, 06 Nov 2026 15:42:58 +0000</pubDate></item></channel></rss>
+-[France : Scénario 2026-2027 – Navigat&lt;/pre&gt;</description><guid isPermaLink="false">9a830efea07dc399</guid><pubDate>Fri, 06 Nov 2026 21:19:11 +0000</pubDate></item></channel></rss>
