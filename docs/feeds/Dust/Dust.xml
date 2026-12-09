@@ -1,5 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — Dust</title><link>https://dust.tt/blog</link><description>Changements détectés sur les pages surveillées par la veille « Dust ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Wed, 09 Dec 2026 02:17:48 +0000</lastBuildDate><item><title>Changement détecté sur https://dust.tt/blog</title><link>https://dust.tt/blog</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — Dust</title><link>https://dust.tt/blog</link><description>Changements détectés sur les pages surveillées par la veille « Dust ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Wed, 09 Dec 2026 16:00:02 +0000</lastBuildDate><item><title>Changement détecté sur https://dust.tt/blog</title><link>https://dust.tt/blog</link><description>&lt;pre&gt;--- 
++++ 
+@@ -77,7 +77,9 @@
+ 
+ ### Argon &amp; Co and Dust partner to transform business processes with AI
+ 
+-The operations strategy and transformation consultancy and the collaborative AI platform are combining their expertise to redesign business processes and...](/blog/argon-co-dust-ai-partnership)[![How to build your first collaborative app in Dust](https://images.ctfassets.net/751ge4ljeqso/3itJ1zzmlDe5AxSsbv4WsQ/e294222e3570a2f37c7a0b50e3e9cf43/How_to_build_your_first_collaborative_app_in_Dust.png?w=3840&amp;fm=webp&amp;q=75)
++The operations strategy and transformation consultancy and the collaborative AI platform are combining their expertise to redesign business processes and...
++
++News](/blog/argon-co-dust-ai-partnership)[![How to build your first collaborative app in Dust](https://images.ctfassets.net/751ge4ljeqso/3itJ1zzmlDe5AxSsbv4WsQ/e294222e3570a2f37c7a0b50e3e9cf43/How_to_build_your_first_collaborative_app_in_Dust.png?w=3840&amp;fm=webp&amp;q=75)
+ 
+ December 3, 2026
+ &lt;/pre&gt;</description><guid isPermaLink="false">f62a1b56c276e785</guid><pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate></item><item><title>Changement détecté sur https://dust.tt/blog</title><link>https://dust.tt/blog</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -61,17 +61,23 @@
  
