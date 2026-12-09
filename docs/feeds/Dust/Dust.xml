@@ -1,5 +1,32 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — Dust</title><link>https://dust.tt/blog</link><description>Changements détectés sur les pages surveillées par la veille « Dust ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Tue, 08 Dec 2026 16:16:04 +0000</lastBuildDate><item><title>Changement détecté sur https://dust.tt/blog</title><link>https://dust.tt/blog</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — Dust</title><link>https://dust.tt/blog</link><description>Changements détectés sur les pages surveillées par la veille « Dust ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Wed, 09 Dec 2026 02:17:48 +0000</lastBuildDate><item><title>Changement détecté sur https://dust.tt/blog</title><link>https://dust.tt/blog</link><description>&lt;pre&gt;--- 
++++ 
+@@ -61,17 +61,23 @@
+ 
+ [All](/blog)[Events](/blog?tag=Events)[Joining Dust](/blog?tag=Joining%20Dust)[News](/blog?tag=News)[Product](/blog?tag=Product)[Customer Stories](/customers)
+ 
+-[![Dust x Argon](https://images.ctfassets.net/751ge4ljeqso/3zyHyO2cH5u1lt7HigwVMs/f64b06ba9df836c5b453218fcd70fe11/Dust_x_Argon.png?w=3840&amp;fm=webp&amp;q=75)](/blog/argon-co-dust-ai-partnership)
++[![How CIOs should think about AI ROI, according to 1Password's CFO](https://images.ctfassets.net/751ge4ljeqso/E9xsGIGXCnLBhUPzmyPE8/9e0bb4c518dd032280d20e8e48f11aab/Blog_Article_1PasswordCFO_Header.png?w=3840&amp;fm=webp&amp;q=75)](/blog/how-cios-should-think-ai-roi-according-to-1passwords-cfo)
+ 
+ December 8, 2026
+ 
+-[## Argon &amp; Co and Dust partner to transform business processes with AI](/blog/argon-co-dust-ai-partnership)
++[## How CIOs should think about AI ROI, according to 1Password's CFO](/blog/how-cios-should-think-ai-roi-according-to-1passwords-cfo)
+ 
+-The operations strategy and transformation consultancy and the collaborative AI platform are combining their expertise to redesign business processes and...
++Greg Henry, CFO of 1Password, says AI budgets should move from experimentation to measurable outcomes and clear ownership. When AI is billed by usage, the CIO...
+ 
+-[Read full article](/blog/argon-co-dust-ai-partnership)
++[Read full article](/blog/how-cios-should-think-ai-roi-according-to-1passwords-cfo)
+ 
+-[![How to build your first collaborative app in Dust](https://images.ctfassets.net/751ge4ljeqso/3itJ1zzmlDe5AxSsbv4WsQ/e294222e3570a2f37c7a0b50e3e9cf43/How_to_build_your_first_collaborative_app_in_Dust.png?w=3840&amp;fm=webp&amp;q=75)
++[![Dust x Argon](https://images.ctfassets.net/751ge4ljeqso/3zyHyO2cH5u1lt7HigwVMs/f64b06ba9df836c5b453218fcd70fe11/Dust_x_Argon.png?w=3840&amp;fm=webp&amp;q=75)
++
++December 8, 2026
++
++### Argon &amp; Co and Dust partner to transform business processes with AI
++
++The operations strategy and transformation consultancy and the collaborative AI platform are combining their &lt;/pre&gt;</description><guid isPermaLink="false">683f013c8180beed</guid><pubDate>Wed, 09 Dec 2026 02:17:46 +0000</pubDate></item><item><title>Changement détecté sur https://dust.tt/blog</title><link>https://dust.tt/blog</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -61,17 +61,23 @@
  
