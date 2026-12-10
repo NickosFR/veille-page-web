@@ -1,5 +1,51 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Thu, 10 Dec 2026 06:12:11 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Thu, 10 Dec 2026 23:46:42 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
++++ 
+@@ -56,7 +56,7 @@
+ 
+ Experts
+ 
+-506
++505
+ 
+ Publications ECO
+ 
+@@ -157,6 +157,24 @@
+ 
+ Image principale
+ 
++[![L'Observatoire financier des entreprises agroalimentaires](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Image-observatoire-financier-1920px.jpg?itok=8f38Ihkg "L'Observatoire financier des entreprises agroalimentaires")](https://etudes-economiques.credit-agricole.com/fr/lobservatoire-financier-des-entreprises-agroalimentaires-grains-0)
++
++[Agri-Agro](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A84)
++
++[L'Observatoire financier des entreprises agroalimentaires - Grains](/fr/lobservatoire-financier-des-entreprises-agroalimentaires-grains-0)
++
++Date de publication
++
++10 Décembre 2026
++
++ • 
++
++Type de contenu
++
++Publication ECO
++
++Image principale
++
+ [![Italie – Une croissance qui résiste dans un environnement dégradé](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Italie-graphique-a-barres-GettyImages-1477097900-1920px.jpg?itok=41yhOiim "Italie – Une croissance qui résiste dans un environnement dégradé")](https://etudes-economiques.credit-agricole.com/fr/italie-une-croissance-qui-resiste-dans-un-environnement-degrade)
+ 
+ [Italie](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A41)
+@@ -175,7 +193,7 @@
+ 
+ Image principale
+ 
+-[![L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Theme_panorama-global_1920px_6.jpg?itok=8SEPsDfr "L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-4-decembre-2026)
++![L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-12/Theme_panorama-global_1920px_6.jpg?itok=RBWLKA9R "L'actualité de la semaine")
+ 
+ [Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
+ 
+@@ -272,26 +290,6 @@
+ [Focus Allemagne](https://etudes-economiques.credit&lt;/pre&gt;</description><guid isPermaLink="false">7fb021d62320b348</guid><pubDate>Thu, 10 Dec 2026 23:46:40 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -175,7 +175,7 @@
  
@@ -1084,23 +1130,4 @@
 +[![Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/UK-Westminster-drapeau-GettyImages-1080705820-1920px.jpg?itok=fhz10PCV "Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire")](https://etudes-economiques.credit-agricole.com/fr/royaume-uni-un-budget-2026-sous-contrainte-entre-soutien-la-croissance-et-rigueur-budgetaire)
  
  [Royaume-Uni](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A59)
- &lt;/pre&gt;</description><guid isPermaLink="false">1de34d613fe57952</guid><pubDate>Mon, 09 Nov 2026 09:16:44 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
-+++ 
-@@ -157,7 +157,7 @@
- 
- Image principale
- 
--![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-11/Theme_panorama-global_1920px_4.jpg?itok=y_1sZhzL "Monde – L'actualité de la semaine")
-+[![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/Theme_panorama-global_1920px_4.jpg?itok=TwEumonQ "Monde – L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-6-novembre-2026)
- 
- [Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
- 
-@@ -175,7 +175,7 @@
- 
- Image principale
- 
--[![Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/UK-Westminster-drapeau-GettyImages-1080705820-1920px.jpg?itok=fhz10PCV "Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire")](https://etudes-economiques.credit-agricole.com/fr/royaume-uni-un-budget-2026-sous-contrainte-entre-soutien-la-croissance-et-rigueur-budgetaire)
-+![Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-11/UK-Westminster-drapeau-GettyImages-1080705820-1920px.jpg?itok=-34hdXgL "Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire")
- 
- [Royaume-Uni](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A59)
- &lt;/pre&gt;</description><guid isPermaLink="false">72c8b35c2e99ffaa</guid><pubDate>Mon, 09 Nov 2026 01:28:18 +0000</pubDate></item></channel></rss>
+ &lt;/pre&gt;</description><guid isPermaLink="false">1de34d613fe57952</guid><pubDate>Mon, 09 Nov 2026 09:16:44 +0000</pubDate></item></channel></rss>
