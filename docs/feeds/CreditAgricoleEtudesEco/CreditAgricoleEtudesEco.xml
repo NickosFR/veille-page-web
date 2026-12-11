@@ -1,5 +1,53 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Thu, 10 Dec 2026 23:46:42 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Fri, 11 Dec 2026 13:57:01 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
++++ 
+@@ -56,7 +56,7 @@
+ 
+ Experts
+ 
+-505
++504
+ 
+ Publications ECO
+ 
+@@ -157,6 +157,24 @@
+ 
+ Image principale
+ 
++[![Pologne – Le problème à trois corps](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Theme_Pays-Dev-Pologne_1920px.jpg?itok=UBsSF44c "Pologne – Le problème à trois corps")](https://etudes-economiques.credit-agricole.com/fr/pologne-le-probleme-trois-corps)
++
++[Pologne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A74)
++
++[Pologne – Le problème à trois corps](/fr/pologne-le-probleme-trois-corps)
++
++Date de publication
++
++11 Décembre 2026
++
++ • 
++
++Type de contenu
++
++Publication ECO
++
++Image principale
++
+ [![L'Observatoire financier des entreprises agroalimentaires](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Image-observatoire-financier-1920px.jpg?itok=8f38Ihkg "L'Observatoire financier des entreprises agroalimentaires")](https://etudes-economiques.credit-agricole.com/fr/lobservatoire-financier-des-entreprises-agroalimentaires-grains-0)
+ 
+ [Agri-Agro](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A84)
+@@ -245,7 +263,7 @@
+ 
+ Image principale
+ 
+-![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-10/Monde-graphiques-GettyImages-2239907452-1920px.jpg?itok=OvlFn21d "Monde – L'actualité de la semaine")
++[![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-10/Monde-graphiques-GettyImages-2239907452-1920px.jpg?itok=Um3Ecs51 "Monde – L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-27-novembre-2026)
+ 
+ [Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
+ 
+@@ -270,26 +288,6 @@
+ [Focus Allemagne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A284)
+ 
+ [Industrie allemande – Face à la vague de transmissions, la préservatio&lt;/pre&gt;</description><guid isPermaLink="false">0af1ae7f662e5b3e</guid><pubDate>Fri, 11 Dec 2026 13:57:00 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -56,7 +56,7 @@
  
@@ -1111,23 +1159,4 @@
 +[![Scénario France](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/image_lire_aussi/public/2026-07/France-tour-Eiffel-GettyImages-601763009-1920px.jpg?itok=MM4a_nvq "Scénario France")](https://etudes-economiques.credit-agricole.com/fr/france-scenario-2026-2027-navigation-en-eaux-troubles-garder-la-tete-hors-de-leau)
  
  [Scénario macroéconomique](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A232)
- &lt;/pre&gt;</description><guid isPermaLink="false">2fc841151cc577e9</guid><pubDate>Tue, 10 Nov 2026 20:17:15 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
-+++ 
-@@ -113,7 +113,7 @@
- 
- Image principale
- 
--![Royaume-Uni  - Scénario](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-03/UK-Tower-Bridge-GettyImages-1071006750-1920px.jpg?itok=EXROkFVS "Royaume-Uni  - Scénario")
-+[![Royaume-Uni  - Scénario](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-03/UK-Tower-Bridge-GettyImages-1071006750-1920px.jpg?itok=P5njgfLX "Royaume-Uni  - Scénario")](https://etudes-economiques.credit-agricole.com/fr/royaume-uni-scenario-2026-2027-leconomie-resiste-mais-letau-se-resserre)
- 
- [Scénario macroéconomique](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A232)
- 
-@@ -175,7 +175,7 @@
- 
- Image principale
- 
--![Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-11/UK-Westminster-drapeau-GettyImages-1080705820-1920px.jpg?itok=-34hdXgL "Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire")
-+[![Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/UK-Westminster-drapeau-GettyImages-1080705820-1920px.jpg?itok=fhz10PCV "Royaume-Uni – Un budget 2026 sous contrainte, entre soutien à la croissance et rigueur budgétaire")](https://etudes-economiques.credit-agricole.com/fr/royaume-uni-un-budget-2026-sous-contrainte-entre-soutien-la-croissance-et-rigueur-budgetaire)
- 
- [Royaume-Uni](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A59)
- &lt;/pre&gt;</description><guid isPermaLink="false">1de34d613fe57952</guid><pubDate>Mon, 09 Nov 2026 09:16:44 +0000</pubDate></item></channel></rss>
+ &lt;/pre&gt;</description><guid isPermaLink="false">2fc841151cc577e9</guid><pubDate>Tue, 10 Nov 2026 20:17:15 +0000</pubDate></item></channel></rss>
