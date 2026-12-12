@@ -1,5 +1,60 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Sat, 12 Dec 2026 06:59:28 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Sat, 12 Dec 2026 23:00:28 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
++++ 
+@@ -56,7 +56,7 @@
+ 
+ Experts
+ 
+-505
++503
+ 
+ Publications ECO
+ 
+@@ -157,6 +157,24 @@
+ 
+ Image principale
+ 
++[![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Theme_panorama-global_1920px_1.png?itok=PoOwffVC "Monde – L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-11-decembre-2026)
++
++[Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
++
++[Monde – L'actualité de la semaine – 11 décembre 2026](/fr/monde-lactualite-de-la-semaine-11-decembre-2026)
++
++Date de publication
++
++11 Décembre 2026
++
++ • 
++
++Type de contenu
++
++Publication ECO
++
++Image principale
++
+ [![Pologne – Le problème à trois corps](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Theme_Pays-Dev-Pologne_1920px.jpg?itok=UBsSF44c "Pologne – Le problème à trois corps")](https://etudes-economiques.credit-agricole.com/fr/pologne-le-probleme-trois-corps)
+ 
+ [Pologne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A74)
+@@ -272,26 +290,6 @@
+ Date de publication
+ 
+ 27 Novembre 2026
+-
+- • 
+-
+-Type de contenu
+-
+-Publication ECO
+-
+-Image principale
+-
+-[![Industrie allemande – Face à la vague de transmissions, la préservation du Mittelstand nécessite sa transformation](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/Allemagne-industrie-shutterstock_2674293203-1920px.jpg?itok=R91XdFCY "Industrie allemande – Face à la vague de transmissions, la préservation du Mittelstand nécessite sa transformation")](https://etudes-economiques.credit-agricole.com/fr/industrie-allemande-face-la-vague-de-transmissions-la-preservation-du-mittelstand-necessite-sa)
+-
+-[Industrie](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A25)
+-
+-[Focus Allemagne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A284)
+-
+-[Industrie allemande – Face à la vague d&lt;/pre&gt;</description><guid isPermaLink="false">7cfaccf1e1c0d073</guid><pubDate>Sat, 12 Dec 2026 23:00:26 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -56,7 +56,7 @@
  
@@ -1149,23 +1204,4 @@
 +[![ZONE EURO – Conjoncture – Flash PIB](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/Europe_GettyImages-1003379918_1920px.jpg?itok=fZh_JZ9e "ZONE EURO – Conjoncture – Flash PIB")](https://etudes-economiques.credit-agricole.com/fr/zone-euro-conjoncture-flash-pib-la-croissance-saffaiblit-au-coeur)
  
  [Zone euro](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A43)
- &lt;/pre&gt;</description><guid isPermaLink="false">815d0afe5d5456bd</guid><pubDate>Wed, 11 Nov 2026 16:56:53 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
-+++ 
-@@ -93,7 +93,7 @@
- 
- Image principale
- 
--[![Scénario France](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/image_lire_aussi/public/2026-07/France-tour-Eiffel-GettyImages-601763009-1920px.jpg?itok=MM4a_nvq "Scénario France")](https://etudes-economiques.credit-agricole.com/fr/france-scenario-2026-2027-navigation-en-eaux-troubles-garder-la-tete-hors-de-leau)
-+[![Scénario France](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-07/France-tour-Eiffel-GettyImages-601763009-1920px.jpg?itok=Tkzsqcnc "Scénario France")](https://etudes-economiques.credit-agricole.com/fr/france-scenario-2026-2027-navigation-en-eaux-troubles-garder-la-tete-hors-de-leau)
- 
- [Scénario macroéconomique](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A232)
- 
-@@ -213,7 +213,7 @@
- 
- Image principale
- 
--[![ZONE EURO – Conjoncture – Flash PIB](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/Europe_GettyImages-1003379918_1920px.jpg?itok=fZh_JZ9e "ZONE EURO – Conjoncture – Flash PIB")](https://etudes-economiques.credit-agricole.com/fr/zone-euro-conjoncture-flash-pib-la-croissance-saffaiblit-au-coeur)
-+![ZONE EURO – Conjoncture – Flash PIB](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-11/Europe_GettyImages-1003379918_1920px.jpg?itok=VQtShC8M "ZONE EURO – Conjoncture – Flash PIB")
- 
- [Zone euro](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A43)
- &lt;/pre&gt;</description><guid isPermaLink="false">bb76962aeb37543f</guid><pubDate>Wed, 11 Nov 2026 01:03:26 +0000</pubDate></item></channel></rss>
+ &lt;/pre&gt;</description><guid isPermaLink="false">815d0afe5d5456bd</guid><pubDate>Wed, 11 Nov 2026 16:56:53 +0000</pubDate></item></channel></rss>
