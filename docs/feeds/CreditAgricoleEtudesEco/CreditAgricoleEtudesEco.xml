@@ -1,5 +1,54 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Mon, 14 Dec 2026 03:41:20 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Veille — CreditAgricoleEtudesEco</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>Changements détectés sur les pages surveillées par la veille « CreditAgricoleEtudesEco ».</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Mon, 14 Dec 2026 20:28:55 +0000</lastBuildDate><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
++++ 
+@@ -155,6 +155,22 @@
+ 
+ # Les dernières analyses
+ 
++[Chine](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A73)
++
++[Union européenne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A42)
++
++[La minute pédago – Le choc chinois 2.0](/fr/la-minute-pedago-le-choc-chinois-20)
++
++Date de publication
++
++14 Décembre 2026
++
++ • 
++
++Type de publication
++
++Vidéo
++
+ Image principale
+ 
+ [![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Theme_panorama-global_1920px_1.png?itok=PoOwffVC "Monde – L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-11-decembre-2026)
+@@ -278,24 +294,6 @@
+ Type de publication
+ 
+ Vidéo
+-
+-Image principale
+-
+-[![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-10/Monde-graphiques-GettyImages-2239907452-1920px.jpg?itok=Um3Ecs51 "Monde – L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-27-novembre-2026)
+-
+-[Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
+-
+-[Monde – L'actualité de la semaine – 27 novembre 2026](/fr/monde-lactualite-de-la-semaine-27-novembre-2026)
+-
+-Date de publication
+-
+-27 Novembre 2026
+-
+- • 
+-
+-Type de contenu
+-
+-Publication ECO
+ 
+ ## Titre Les dossiers ECO
+ &lt;/pre&gt;</description><guid isPermaLink="false">6fac2a43796a405f</guid><pubDate>Mon, 14 Dec 2026 20:28:53 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
 +++ 
 @@ -56,7 +56,7 @@
  
@@ -1194,23 +1243,4 @@
 -
 -Image principale
 -
--[![](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2025-11/Mond&lt;/pre&gt;</description><guid isPermaLink="false">73d7708e976e06db</guid><pubDate>Thu, 12 Nov 2026 22:05:05 +0000</pubDate></item><item><title>Changement détecté sur https://etudes-economiques.credit-agricole.com/fr</title><link>https://etudes-economiques.credit-agricole.com/fr</link><description>&lt;pre&gt;--- 
-+++ 
-@@ -56,7 +56,7 @@
- 
- Experts
- 
--503
-+502
- 
- Publications ECO
- 
-@@ -157,7 +157,7 @@
- 
- Image principale
- 
--[![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-11/Theme_panorama-global_1920px_4.jpg?itok=TwEumonQ "Monde – L'actualité de la semaine")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-6-novembre-2026)
-+![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-11/Theme_panorama-global_1920px_4.jpg?itok=y_1sZhzL "Monde – L'actualité de la semaine")
- 
- [Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)
- &lt;/pre&gt;</description><guid isPermaLink="false">ddb93c2c2ef3379d</guid><pubDate>Thu, 12 Nov 2026 15:47:58 +0000</pubDate></item></channel></rss>
+-[![](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2025-11/Mond&lt;/pre&gt;</description><guid isPermaLink="false">73d7708e976e06db</guid><pubDate>Thu, 12 Nov 2026 22:05:05 +0000</pubDate></item></channel></rss>

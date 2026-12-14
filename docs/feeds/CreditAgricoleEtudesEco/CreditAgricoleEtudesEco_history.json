@@ -1454,5 +1454,12 @@
     "detected_at": "2026-12-14T03:41:18.646410+00:00",
     "status": "changed",
     "diff": "--- \n+++ \n@@ -56,7 +56,7 @@\n \n Experts\n \n-503\n+501\n \n Publications ECO\n \n@@ -281,7 +281,7 @@\n \n Image principale\n \n-![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/large/public/2026-10/Monde-graphiques-GettyImages-2239907452-1920px.jpg?itok=OvlFn21d \"Monde – L'actualité de la semaine\")\n+[![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-10/Monde-graphiques-GettyImages-2239907452-1920px.jpg?itok=Um3Ecs51 \"Monde – L'actualité de la semaine\")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-27-novembre-2026)\n \n [Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)\n "
+  },
+  {
+    "guid": "6fac2a43796a405f",
+    "url": "https://etudes-economiques.credit-agricole.com/fr",
+    "detected_at": "2026-12-14T20:28:53.633148+00:00",
+    "status": "changed",
+    "diff": "--- \n+++ \n@@ -155,6 +155,22 @@\n \n # Les dernières analyses\n \n+[Chine](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A73)\n+\n+[Union européenne](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=geo%3A42)\n+\n+[La minute pédago – Le choc chinois 2.0](/fr/la-minute-pedago-le-choc-chinois-20)\n+\n+Date de publication\n+\n+14 Décembre 2026\n+\n+ • \n+\n+Type de publication\n+\n+Vidéo\n+\n Image principale\n \n [![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-12/Theme_panorama-global_1920px_1.png?itok=PoOwffVC \"Monde – L'actualité de la semaine\")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-11-decembre-2026)\n@@ -278,24 +294,6 @@\n Type de publication\n \n Vidéo\n-\n-Image principale\n-\n-[![Monde – L'actualité de la semaine](/s3-b-dj-prod-drupal-internet/s3fs-public/styles/card_375_280/public/2026-10/Monde-graphiques-GettyImages-2239907452-1920px.jpg?itok=Um3Ecs51 \"Monde – L'actualité de la semaine\")](https://etudes-economiques.credit-agricole.com/fr/monde-lactualite-de-la-semaine-27-novembre-2026)\n-\n-[Panorama global](https://etudes-economiques.credit-agricole.com/search?f%5B0%5D=theme%3A23)\n-\n-[Monde – L'actualité de la semaine – 27 novembre 2026](/fr/monde-lactualite-de-la-semaine-27-novembre-2026)\n-\n-Date de publication\n-\n-27 Novembre 2026\n-\n- • \n-\n-Type de contenu\n-\n-Publication ECO\n \n ## Titre Les dossiers ECO\n "
   }
 ]
